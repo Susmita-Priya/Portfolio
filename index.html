@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://susmita-priya.github.io/Portfolio/">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#140201">
+<meta name="theme-color" content="#f7ede5">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://susmita-priya.github.io/Portfolio/">
 <meta property="og:title" content="Susmita Rani Saha, software engineer">
@@ -17,8 +17,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Serif:wght@400;500&display=swap">
 <style>
-/* Follows the JoomShaper Tuber demo: burnt orange and near-black maroon, Bebas Neue capitals, IBM Plex Serif text, cards cut by slits. One palette in both themes. */
-:root{color-scheme:light;--maroon:#140201;--ink:#1f0502;--grey:#665d5b;--pale:#f3f2f1;--line:#ddd8d6;--fire:#d9480f;--cut:#fff;--caps:"Bebas Neue","Arial Narrow",Impact,sans-serif}
+/* Follows the JoomShaper Tuber demo, with a quiet plaster wall and a round portrait for the opening screen: burnt orange and near-black maroon, Bebas Neue capitals, IBM Plex Serif text, cards cut by slits. One palette in both themes. */
+:root{color-scheme:light;--maroon:#140201;--ink:#1f0502;--grey:#665d5b;--pale:#f3f2f1;--line:#ddd8d6;--fire:#d9480f;--wall:#f7ede5;--cut:#fff;--caps:"Bebas Neue","Arial Narrow",Impact,sans-serif}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:92px}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "IBM Plex Serif",Georgia,serif;overflow-x:hidden;overflow-x:clip}
 .in{max-width:1150px;margin:0 auto;padding:0 20px}h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
@@ -46,26 +46,26 @@ a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%;heigh
 <symbol id="mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.700" d="M3 5.500h18v13H3zM3 6.500l9 7 9-7"/></symbol>
 </defs></svg>
 <style>
-.bar{position:fixed;inset:0 0 auto;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:22px clamp(16px,2.700vw,38px);color:#fff;transition:background .25s,padding .25s,color .25s}
+.bar{position:fixed;inset:0 0 auto;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:22px clamp(16px,2.700vw,38px);color:var(--ink);transition:background .25s,padding .25s,color .25s}
 .menu{display:flex;gap:clamp(12px,1.250vw,30px)}@media(min-width:1240px) and (max-width:1439px){.menu .wide{display:none}}.menu a{font:400 18px/1 var(--caps);letter-spacing:.09em;text-transform:uppercase;text-decoration:none;padding:14px 0}.menu a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .brand{font:400 32px/1 var(--caps);text-decoration:none;opacity:0;transition:opacity .25s;white-space:nowrap}
-.soc{display:flex;justify-content:flex-end;align-items:center;gap:4px}.soc a:not(.pill){width:42px;height:44px;display:grid;place-items:center}.soc .pill{margin-left:10px;background:rgb(40 10 2/.6);border-color:transparent}
-.bar.on{background:#fff;color:#1a1a1a;padding-block:11px;box-shadow:0 1px 0 #e9e5e3}.bar.on .brand{opacity:1}.bar.on .soc .pill{background:#000}.soc .pill:hover,.bar.on .soc .pill:hover{background:var(--fire);color:#fff;border-color:transparent}
+.soc{display:flex;justify-content:flex-end;align-items:center;gap:4px}.soc a:not(.pill){width:42px;height:44px;display:grid;place-items:center}.soc .pill{margin-left:10px;background:rgb(255 255 255/.5);border-color:rgb(31 5 2/.34);color:var(--ink)}
+.bar.on{background:#fff;color:#1a1a1a;padding-block:11px;box-shadow:0 1px 0 #e9e5e3}.bar.on .brand{opacity:1}.soc .pill:hover,.bar.on .soc .pill:hover{background:var(--fire);color:#fff;border-color:transparent}
 .burger{display:none;min-height:44px;padding:0 16px;border:1px solid;border-radius:99px;background:none;font-size:15px}
 /* the opening screen is laid out in units of the picture: 100u is its full width */
-.hero{--u:clamp(10.4px,1vw,19px);position:relative;background:linear-gradient(#340702,#2a0502 calc(70*var(--u)),#190201);color:#fff;--cut:#2b0502;padding:calc(55.5*var(--u)) 0 clamp(64px,7vw,100px);overflow:hidden;overflow:clip}
-.wall{position:absolute;top:0;left:50%;width:calc(100*var(--u));height:calc(70*var(--u));transform:translateX(-50%)}.wall img{width:100%;height:100%;object-fit:cover}.hero::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:calc(9*var(--u));background:linear-gradient(rgb(20 2 1/.42),transparent)}#projects{position:relative;z-index:2}
-.ring{position:absolute;z-index:1;left:calc(50% + .3*var(--u));top:calc(30.4*var(--u));width:calc(54.200*var(--u));aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}.ring g{transform-origin:400px 400px;rotate:var(--turn,0deg)}.ring text{font:400 43px var(--caps);fill:#fff;text-transform:uppercase}
-.name{position:absolute;z-index:2;inset:calc(30*var(--u)) 0 auto;text-align:center;padding:0 16px}.name h1{font-size:calc(6.900*var(--u));line-height:.92;letter-spacing:-.012em}.name p{font-size:clamp(16px,1.300vw,21px);margin:calc(.450*var(--u)) 0 calc(1*var(--u))}.name .pill{min-height:clamp(42px,3.600vw,50px)}
+.hero{--u:clamp(10.4px,1vw,19px);position:relative;background:var(--wall);--cut:var(--wall);padding:calc(59*var(--u)) 0 clamp(64px,7vw,100px);overflow:hidden;overflow:clip}
+.wall{position:absolute;top:0;left:50%;width:calc(100*var(--u));height:calc(70*var(--u));transform:translateX(-50%)}.wall img{width:100%;height:100%;object-fit:cover}#projects{position:relative;z-index:2}
+.ring{position:absolute;z-index:1;left:calc(50% + .3*var(--u));top:calc(30.4*var(--u));width:calc(58*var(--u));aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}.ring g{transform-origin:400px 400px;rotate:var(--turn,0deg)}.ring text{font:400 40px var(--caps);fill:#8c4a35;text-transform:uppercase}
+.name{position:absolute;z-index:2;inset:calc(34.400*var(--u)) 0 auto;text-align:center;padding:0 16px}.name h1{font-size:calc(5.500*var(--u));line-height:.92;letter-spacing:-.008em}.name p{font-size:clamp(16px,1.300vw,21px);margin:calc(.420*var(--u)) 0 calc(.780*var(--u))}.name .pill{min-height:clamp(42px,3.500vw,50px);background:none;border-color:var(--ink);color:var(--ink)}.name .pill:hover{background:var(--ink);color:#fff}
 @media(min-width:1901px){.wall img{-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}}
-.hero .head{color:#fff;margin-bottom:clamp(22px,2.700vw,46px)}.hero .head h2{font-size:clamp(42px,4.200vw,62px)}
+.hero .head{margin-bottom:clamp(22px,2.700vw,46px)}.hero .head h2{font-size:clamp(42px,4.200vw,62px)}
 .shot{position:relative;display:block;width:clamp(256px,25vw,345px);aspect-ratio:3/4.080;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}.shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.shot:hover img{transform:scale(1.050)}
 .shot::before,.shot::after{content:"";position:absolute;z-index:1}.shot::before{inset:0 0 81%;background:linear-gradient(rgb(0 0 0/.44),rgb(0 0 0/.34) 52%,transparent)}.shot::after{inset:36% 0 0;background:linear-gradient(transparent,rgb(0 0 0/.34) 50%,rgb(0 0 0/.68))}.shot small{position:absolute;z-index:3;top:18px;left:20px;font-size:15px;}
 .shot span{position:absolute;z-index:3;inset:auto 14px 26px;text-align:center;font-size:17px;line-height:1.3}.shot b{display:block;margin-top:4px;font:400 clamp(30px,2.700vw,38px)/1.040 var(--caps);letter-spacing:.045em;text-transform:uppercase}
-@media(min-width:641px) and (max-width:1239px){.hero{padding-top:calc(60*var(--u))}.ring{width:calc(58*var(--u))}.ring text{font-size:40px}}
+@media(min-width:641px) and (max-width:1239px){.hero{padding-top:calc(64*var(--u))}.ring{width:calc(62.200*var(--u))}.ring text{font-size:37px}}
 @media(max-width:1239px){.bar{grid-template-columns:1fr auto auto;padding-block:14px}.brand{grid-column:1;grid-row:1}.burger{display:block}.soc a:not(.pill){display:none}.menu{position:absolute;inset:100% 0 auto;display:none;flex-direction:column;gap:0;background:#fff;color:#1a1a1a;padding:8px 20px 20px;box-shadow:0 20px 30px rgb(0 0 0/.18)}.menu.open{display:flex}.menu a{padding:16px 0;border-bottom:1px solid #eee;font-size:22px}}
 @media(max-width:480px){.bar{gap:10px}.soc .pill{font-size:0;gap:0;padding:0 14px;margin:0}}
-@media(max-width:640px){.hero{--u:calc(100vw/48);padding-top:calc(570px + 8vw)}.wall{width:100%;height:auto;aspect-ratio:1152/1680}.ring{display:none}.name{inset:62.500vw 0 auto}.name h1{font-size:clamp(80px,26vw,150px);line-height:.88}.name p{margin:12px 0 16px}}
+@media(max-width:640px){.hero{--u:calc(100vw/48);padding-top:calc(65*var(--u) + 146px)}.wall{width:100%;height:auto;aspect-ratio:1152/1680}.ring{display:none}.name{inset:calc(48.300*var(--u)) 0 auto}.name h1{font-size:calc(9.200*var(--u))}.name p{margin:8px 0 16px}}
 </style>
 <header class="bar" id="bar"><nav class="menu" id="menu" aria-label="Sections"><a href="#projects">Projects</a><a href="#research">Research</a><a href="#news" class="wide">News</a><a href="#story">Story</a><a href="#experience">Experience</a><a href="#awards">Awards</a><a href="#volunteering">Volunteering</a></nav>
 <a class="brand" href="#top">Susmita Saha</a>
@@ -74,7 +74,7 @@ a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%;heigh
 
 <main>
 <section class="hero" id="top">
-<picture class="wall" style="display:block"><source media="(max-width:640px)" srcset="img/hero-s.webp"><img src="img/hero.webp" width="2400" height="1680" alt="Susmita Rani Saha, wearing round glasses and a dark blazer, stands in an opening broken through a cracked orange wall"></picture>
+<picture class="wall" style="display:block"><source media="(max-width:640px)" srcset="img/hero-s.webp"><img src="img/hero.webp" width="2400" height="1680" alt="Susmita Rani Saha, wearing round glasses and a dark blazer, in a round frame on a softly lit wall"></picture>
 <svg class="ring" viewBox="0 0 800 800" aria-hidden="true"><g><path id="arc" d="M109.600 598.900A352 352 0 1 0 678.500 184.700" fill="none"/><text><textPath href="#arc" textLength="1112">Software engineer · Researcher · Speaker · Debater</textPath></text></g></svg>
 <div class="name" id="name"><h1>Susmita<br>Rani Saha</h1><p>Associate Software Engineer at Ollyo, Dhaka</p><a class="pill ghost" href="#projects">See my projects</a></div>
 <div id="projects"><div class="in head"><h2>Projects</h2><a href="https://github.com/Susmita-Priya">All code on GitHub</a><span class="arr"><button data-rail="shots" data-d="-1" aria-label="Previous projects"><svg width="22" height="14" style="scale:-1 1"><use href="#go"/></svg></button><button data-rail="shots" data-d="1" aria-label="Next projects"><svg width="22" height="14"><use href="#go"/></svg></button></span></div>
@@ -218,8 +218,8 @@ details{margin-top:8px}summary{cursor:pointer;min-height:44px;display:inline-fle
 <style>
 .prizes{background:var(--maroon);color:#fff;--cut:var(--maroon);padding:clamp(64px,8vw,104px) 0}.podium,.finals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.finals{margin-top:22px}
 .prize{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4.300;background:#3a1208;isolation:isolate}.finals .prize{aspect-ratio:4/3.050}.prize img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}.prize:hover img{transform:scale(1.045)}
-.prize::before,.prize::after{content:"";position:absolute;z-index:1;inset:0 0 81%;background:radial-gradient(ellipse 62% 96% at 12% 24%,rgb(0 0 0/.50),transparent),linear-gradient(rgb(0 0 0/.42),rgb(0 0 0/.32) 52%,transparent)}.prize::after{inset:44% 0 0;background:linear-gradient(transparent,rgb(0 0 0/.50) 46%,rgb(0 0 0/.76))}.finals .prize::before{inset:0 0 70%}.finals .prize::after{inset:26% 0 0;background:linear-gradient(transparent,rgb(0 0 0/.52) 44%,rgb(0 0 0/.80))}
-.prize .when{position:absolute;z-index:3;top:17px;left:20px;font-size:15px}.prize .cut{top:19%}.won{position:absolute;z-index:3;inset:auto 20px 22px}.won b{display:block;font:400 clamp(56px,6.400vw,84px)/.88 var(--caps);letter-spacing:-.005em;text-transform:uppercase}.won h3{font-size:clamp(18px,1.550vw,20.500px);line-height:1.270;margin-top:12px}.won p{font-size:15.500px;line-height:1.350;color:#f1e6e1;margin-top:5px}.finals .won b{font-size:clamp(31px,3.100vw,40px);line-height:.95;letter-spacing:.015em}.finals .won h3{font-size:16.500px;margin-top:7px}.finals .won{bottom:18px}
+.prize::before,.prize::after{content:"";position:absolute;z-index:1;inset:0 0 81%;background:radial-gradient(ellipse 62% 96% at 12% 24%,rgb(0 0 0/.50),transparent),linear-gradient(rgb(0 0 0/.42),rgb(0 0 0/.32) 52%,transparent)}.prize::after{inset:44% 0 0;background:linear-gradient(transparent,rgb(0 0 0/.50) 46%,rgb(0 0 0/.76))}.finals .prize::before{inset:0 0 62%;-webkit-mask-image:linear-gradient(#000 45%,transparent);mask-image:linear-gradient(#000 45%,transparent)}.finals .prize::after{inset:26% 0 0;background:linear-gradient(transparent,rgb(0 0 0/.52) 44%,rgb(0 0 0/.80))}
+.prize .when{position:absolute;z-index:3;top:17px;left:20px;font-size:15px}.prize .cut{top:19%}.won{position:absolute;z-index:3;inset:auto 20px 22px}.won b{display:block;font:400 clamp(56px,6.400vw,84px)/.88 var(--caps);letter-spacing:-.005em;text-transform:uppercase}.won h3{font-size:clamp(18px,1.550vw,20.500px);line-height:1.270;margin-top:12px}.won p{font-size:15.500px;line-height:1.350;color:#f1e6e1;margin-top:5px}.podium .won p{font-size:15px;letter-spacing:-.008em}.finals .won b{font-size:clamp(31px,3.100vw,40px);line-height:.95;letter-spacing:.015em}.finals .won h3{font-size:16.500px;margin-top:7px}.finals .won{bottom:18px}
 .papersrail{padding:clamp(64px,8vw,104px) 0 clamp(70px,10vw,130px)}
 .pass{position:relative;display:block;width:292px;height:392px;border:0;border-radius:16px;overflow:hidden;padding:0;text-align:left;color:#fff;background:var(--g)}.pass .y{position:absolute;top:22px;left:20px;font:400 58px/1 var(--caps);letter-spacing:.03em}.pass img{position:absolute;left:50%;top:47%;width:214px;transform:translate(-50%,-50%) rotate(-3deg);border-radius:4px;box-shadow:0 16px 34px rgb(0 0 0/.38);transition:transform .35s}.pass:hover img{transform:translate(-50%,-54%) rotate(0) scale(1.060)}.pass .d{position:absolute;inset:auto 20px 20px;font-size:15px;line-height:1.300}.pass .d b{display:block;font:400 29px/1.020 var(--caps);letter-spacing:.035em;text-transform:uppercase;margin-bottom:5px}.pass .cut{top:27%;--l:17%;--r:11%;z-index:3}
 dialog{border:0;padding:0;margin:auto;background:#fff;color:var(--ink);border-radius:14px;width:min(1040px,calc(100vw - 24px));max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto}dialog::backdrop{background:rgb(20 2 1/.86)}dialog img{width:100%;max-height:calc(100vh - 150px);max-height:calc(100dvh - 150px);object-fit:contain;background:var(--pale)}.dlg{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 18px}.dlg p{flex:1 1 260px;line-height:1.400}.dlg p b{font-weight:500}.dlg .pill{padding:0 18px}
@@ -228,9 +228,9 @@ dialog{border:0;padding:0;margin:auto;background:#fff;color:var(--ink);border-ra
 </style>
 <section class="prizes" id="awards"><div class="in"><div class="head"><h2>Awards</h2></div>
 <ul class="podium">
-<li class="prize"><img src="img/bulb.webp" width="718" height="957" loading="lazy" alt="A green seedling growing inside a light bulb"><i class="cut"></i><time class="when" datetime="2024-05-26">26 May 2024</time><div class="won"><b>Top 10</b><h3>Orange Corners BD Ideation Challenge 3.0</h3><p>National finalist with Team AgriVillage</p></div></li>
-<li class="prize"><img src="img/silver.webp" width="718" height="957" loading="lazy" alt="A silver medal with the number 2"><i class="cut"></i><time class="when" datetime="2020-02-23">23 February 2020</time><div class="won"><b>2nd place</b><h3>Intra-Departmental Programming Contest</h3><p>JnU Competitive Programming Community</p></div></li>
+<li class="prize"><img src="img/silver.webp" width="718" height="957" loading="lazy" alt="A silver medal with the number 2, in front of a laptop showing code"><i class="cut"></i><time class="when" datetime="2020-02-23">23 February 2020</time><div class="won"><b>2nd place</b><h3>Intra-Departmental Programming Contest</h3><p>JnU Competitive Programming Community</p></div></li>
 <li class="prize"><img src="img/bronze.webp" width="718" height="957" loading="lazy" alt="A bronze medal with the number 3"><i class="cut"></i><time class="when" datetime="2022-10-23">23 October 2022</time><div class="won"><b>3rd place</b><h3>Intra-University Project Showcase Competition</h3><p>With Team_Fixit and the health monitor</p></div></li>
+<li class="prize"><img src="img/bulb.webp" width="718" height="957" loading="lazy" alt="A green seedling growing inside a light bulb"><i class="cut"></i><time class="when" datetime="2024-05-26">26 May 2024</time><div class="won"><b>Top 10</b><h3>Orange Corners BD Ideation Challenge 3.0</h3><p>National finalist with Team AgriVillage</p></div></li>
 </ul>
 <ul class="finals">
 <li class="prize"><img src="img/cap.webp" width="800" height="600" loading="lazy" alt=""><span class="when">Several semesters</span><div class="won"><b>Merit scholarship</b><h3>Jagannath University, for academic performance</h3></div></li>
@@ -288,15 +288,17 @@ const easy={behavior:calm?'auto':'smooth'};
 
 // Certificates: year, scan, title, line under it, colours
 const certs=[
-['2025','ml','Python with Machine Learning','EDGE project, 80 hours','Department of CSE, Jagannath University, under the EDGE project of the Bangladesh Computer Council. March 2024 to February 2025, 80 hours.','#e11d2e,#7a0514'],
-['2023','cloud','Cloud Computing','CI/CD, Docker and Kubernetes','Prime Tech Solutions and IIT, University of Dhaka, under the EDGE project of the Bangladesh Computer Council. September to December 2023.','#ee6500,#ad3000'],
 ['2026','ieee','Invited speaker, IEEE WIE Day','IEEE WIE webinar, 27 June 2026','“The Career Blueprint: Women Redefining Tech”, a webinar by the IEEE WIE Jagannath University Student Branch Affinity Group, 27 June 2026.','#7a2bd6,#2a0f7a'],
-['2023','wadhwani','Employability skills','Wadhwani Foundation, 77 hours','21st Century Employability Skilling Program, Wadhwani Foundation, 77 hours, November 2023.','#0f8f86,#063f4a'],
 ['2021','ngpc','National Girls’ Programming Contest','With team JnU_LMS','National contest, 2021, with team JnU_LMS.','#e6236f,#a83a00'],
 ['2020','ada','Ada Lovelace Celebration','National programming contest','Bangladesh Open Source Network, Dhaka, 2–3 January 2020.','#a97a08,#573403'],
+['2020','cpc','Intra-Departmental Programming Contest','Second position','Second position, Intra-Departmental Programming Contest 2020, organised by the JnU Competitive Programming Community, 23 February 2020.','#3b4cca,#141a5c'],
+['2025','ml','Python with Machine Learning','EDGE project, 80 hours','Department of CSE, Jagannath University, under the EDGE project of the Bangladesh Computer Council. March 2024 to February 2025, 80 hours.','#e11d2e,#7a0514'],
+['2023','cloud','Cloud Computing','CI/CD, Docker and Kubernetes','Prime Tech Solutions and IIT, University of Dhaka, under the EDGE project of the Bangladesh Computer Council. September to December 2023.','#ee6500,#ad3000'],
+['2022','showcase','Project Showcase Competition','3rd place, Team_Fixit','3rd place with Team_Fixit, Intra University Project Showcase Competition, Department of CSE, Jagannath University, 23 October 2022.','#0b7fc2,#062c5c'],
 ['2024','secretary','Training & Workshop Secretary','JnU Debating Society','Jagannath University Debating Society (JnUDS), member from 2021 to 2024. Organised debate training and workshops for members.','#1f5fe0,#0a1f6b'],
 ['2024','league','Debate Premier League','JnU Debating Society','Debater, JnUDS Debate Premier League, 23 May 2024.','#2f9a4f,#0c3f2a'],
-['2024','workshop','Annual Debate Workshop','Barowary, AP and BP debate','JnUDS Annual Debate Workshop, 6 March 2024. Training in Barowary, AP and BP debate and argumentation.','#d6336c,#4a1259']];
+['2024','workshop','Annual Debate Workshop','Barowary, AP and BP debate','JnUDS Annual Debate Workshop, 6 March 2024. Training in Barowary, AP and BP debate and argumentation.','#d6336c,#4a1259'],
+['2023','wadhwani','Employability skills','Wadhwani Foundation, 77 hours','21st Century Employability Skilling Program, Wadhwani Foundation, 77 hours, November 2023.','#0f8f86,#063f4a']];
 $('passes').innerHTML=certs.map((c,i)=>`<li><button class="pass" data-i="${i}" style="--g:linear-gradient(150deg,${c[5]})" aria-label="Open certificate: ${c[2]}"><span class="y">${c[0]}</span><img src="img/${c[1]}-s.jpg" width="480" height="340" loading="lazy" alt=""><i class="cut"></i><span class="d"><b>${c[2]}</b>${c[3]}</span></button></li>`).join('');
 let at=0; const lb=$('lb');
 const show=i=>{at=(i+certs.length)%certs.length; const c=certs[at]; $('lbi').src=`img/${c[1]}.jpg`; $('lbi').alt=`Scanned certificate: ${c[2]}`; $('lbt').innerHTML=`<b>${c[2]}</b><br>${c[4]}`};
